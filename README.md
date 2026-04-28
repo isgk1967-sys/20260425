@@ -23,6 +23,7 @@
 | 第4章 | [主要機能ガイド](./chapters/04_key_features.md) | 便利な機能の紹介 |
 | 第5章 | [実践的な使用例](./chapters/05_practical_examples.md) | 実際の開発シーンでの活用 |
 | 第6章 | [よくある質問（FAQ）](./chapters/06_faq.md) | つまずきポイントの解決 |
+| 第7章 | [マルチエージェント入門](./chapters/07_multi_agent_system.md) | 3人のAIエージェント（マーケ／マネジメント／リサーチ）の作り方 |
 
 ---
 
